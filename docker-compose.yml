@@ -35,7 +35,7 @@ services:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/interviewprep
       SPRING_DATASOURCE_USERNAME: postgres
       SPRING_DATASOURCE_PASSWORD: password
-      GEMINI_API_KEY: AIzaSyDvHVUaJHqL5PN3rHqQUbC2vhyIR891n3A
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
 
 
   frontend:
